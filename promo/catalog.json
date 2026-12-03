@@ -1,6 +1,6 @@
 {
-  "version": 11,
-  "updated": "2026-11-28",
+  "version": 12,
+  "updated": "2026-12-03",
   "enabled": true,
   "placements": {
     "menu": true,
@@ -234,7 +234,7 @@
       "stores": {
         "google": {
           "package": "com.taninteractive.gushback",
-          "live": false
+          "live": true
         }
       },
       "weight": 1
